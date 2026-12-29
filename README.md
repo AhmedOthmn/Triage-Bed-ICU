@@ -2,7 +2,7 @@
 
 A Windows desktop app (C++ / Win32) that classifies emergency patients from their vital signs, queues them by priority, allocates beds and assigns doctors.
 
-![Main window](![Uploading image.png…]()
+![Main window](images/main-window.png)
 )
 
 ## Features
