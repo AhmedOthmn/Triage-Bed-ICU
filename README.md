@@ -28,15 +28,8 @@ A Windows desktop app (C++ / Win32) that classifies emergency patients from thei
 2. Add `src/ER_Triage.cpp` to Source Files.
 3. Press **Ctrl+F5**, then click **Load Demo Patients**.
 
-## Documents
-
-- [Project report](docs/Project_Report.pdf)
-- [Presentation](docs/Presentation.pdf)
-
 ## Team
 
 Abdelrahman Amr Shawky, Adam Ahmed Reda, AlHussein Mohamed Hassan, Ibrahim Mohamed Gaber, Ahmed Ehab Fathy, Abanoub Khalil
-
-BIS261 Field Training (1) final project. Supervised by Dr. Mostafa Elmohndes and Eng. Alshimaa Teaima.
 
 > Educational project only. The triage thresholds are simplified and not for clinical use.
