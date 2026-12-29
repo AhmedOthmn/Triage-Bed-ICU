@@ -1,8 +1,8 @@
 # Emergency Room Triage & Bed Allocation System
 
 A Windows desktop app (C++ / Win32) that classifies emergency patients from their vital signs, queues them by priority, allocates beds and assigns doctors.
+![Uploading WhatsApp Image 2026-12-12 at 7.56.48 PM (2).jpeg…]()
 
-![Main window](images/main-window.png)
 
 ## Features
 
