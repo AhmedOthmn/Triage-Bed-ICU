@@ -3,7 +3,6 @@
 A Windows desktop app (C++ / Win32) that classifies emergency patients from their vital signs, queues them by priority, allocates beds and assigns doctors.
 
 ![Main window](images/main-window.png)
-)
 
 ## Features
 
@@ -26,7 +25,7 @@ A Windows desktop app (C++ / Win32) that classifies emergency patients from thei
 ## Build and run
 
 1. In Visual Studio, create an **Empty Project** (C++).
-2. Add `src/ER_Triage.cpp` to Source Files.
+2. Add `main.cpp` to Source Files.
 3. Press **Ctrl+F5**, then click **Load Demo Patients**.
 
 ## Team
